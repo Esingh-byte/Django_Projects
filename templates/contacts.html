@@ -1,0 +1,124 @@
+{% extends "base.html" %} {% load static %} {% block title %}Contacts{% endblock title %} {% block body %}
+
+<style>
+  /* ===============================
+   CONTACT SECTION
+================================ */
+
+  .contact-section {
+    width: 100%;
+    height: 480px;
+
+    background-image: url("{% static 'contact.jpg' %}");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Overlay */
+  .contact-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+  }
+
+  /* Text */
+  .contact-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+  }
+
+  .contact-content h1 {
+    font-size: 100px;
+    font-weight: 600;
+    color: white;
+    letter-spacing: 2px;
+    font-family: "Poppins", sans-serif;
+  }
+
+  /* Mobile */
+  @media (max-width: 768px) {
+    .contact-section {
+      height: 250px;
+    }
+
+    .contact-content h1 {
+      font-size: 40px;
+    }
+  }
+
+  /* FORM SECTION ONLY */
+  .form-section {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+    background: #fff;
+  }
+
+  .contact-card {
+    width: 100%;
+    max-width: 700px;
+  }
+
+  /* Small centered button */
+  .send-btn {
+    background-color: #1325e9;
+    color: white;
+    padding: 10px 28px;
+    font-size: 15px;
+    border-radius: 8px;
+  }
+</style>
+
+<!-- Contact Hero Section -->
+<div class="contact-section">
+  <div class="contact-content">
+    <h1>Contact Us</h1>
+  </div>
+</div>
+
+<form method="post">
+  {% csrf_token %}
+
+<div class="form-section">
+  <div class="contact-card">
+    <div class="mb-3">
+      <label class="Name-label">Name</label>
+      <input type="text" class="form-control" id="name" name="name"placeholder="Enter your name" />
+    </div>
+
+    <div class="mb-3">
+      <label class="Email-label">Email address</label>
+      <input type="email" class="form-control" id="email" name="email" placeholder="Enter your Email" />
+    </div>
+
+    <div class="mb-3">
+      <label class="Phone-label">Phone number</label>
+      <input type="tel" class="form-control" id="phone" name="phone" placeholder="Enter your phone number" />
+    </div>
+
+    <div class="mb-3">
+      <label class="Message-label">Message</label>
+      <textarea class="form-control" placeholder="Write your message..." rows="4" id="desc" name="desc"></textarea>
+    </div>
+
+    <div class="text-center">
+      <button class="btn btn-dark send-btn">Send Message</button>
+    </div>
+    
+  </div>
+</div>
+</form>
+
+{% endblock body %}
+ 

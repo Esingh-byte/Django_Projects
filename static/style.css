@@ -1,0 +1,208 @@
+/* ===============================
+   HERO SECTION
+================================ */
+
+.hero-section {
+    width: 100%;
+    height: 480px;
+
+    background-image: url("/static/main.jpg"); /* Django static path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 0;
+    margin: 2px auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Dark Overlay */
+.hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 1;
+}
+
+/* Text Content */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+/* Main Hero Text */
+.hero-content h1 {
+    font-size: 120px;   /* Reduced from 180 */
+    font-weight: 600;
+    color: white;
+    letter-spacing: 2px;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* ===============================
+   MOBILE HERO
+================================ */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        height: 240px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+}
+
+
+/* ===============================
+   PRODUCT CARDS
+================================ */
+
+.product-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+
+    transition: 0.3s ease;
+
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Hover Effect */
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+}
+
+
+/* Product Image */
+.product-card img {
+    width: 100%;
+    height: 220px;
+
+    object-fit: contain; /* no cutting */
+
+    border-radius: 20px;
+
+    margin-bottom: 15px;
+
+    transition: transform 0.3s ease;
+}
+
+/* Zoom on hover */
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+
+/* Product Title */
+.product-card h5 {
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 5px;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Product Price */
+.product-card .price {
+    font-size: 16px;
+    color: #28a745; /* Bootstrap's green */             
+
+    font-weight: 600;
+    margin-bottom: 15px;
+}                              
+/* ===== Section Title Style ===== */
+
+.section-title h2 {
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    color: #222;
+
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+
+    margin-bottom: 10px;
+}
+
+
+.section-title span {
+    display: block;
+    width: 60px;
+    height: 2px;
+    background: #6c7ae0;
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .section-title h2 {
+        font-size: 24px;
+    }
+
+/* STORY SECTION — spacing like product section */
+.story-section {
+  margin-top: 80px;     /* GAP from products */
+  margin-bottom: 40px;
+}
+
+/* IMAGE */
+.story-image {
+   padding: 20px;
+  width: 40%;
+  border-radius: 2px;
+}
+
+/* STORY TEXT CONTAINER */
+.story-text {
+  max-width: 520px;
+  margin: 0 auto;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* HEADING — Luxury Style */
+.story-text h5 {
+  font-size: 22px;
+  letter-spacing: 4px;      /* KEY difference */
+  font-weight: 400;         /* Thin elegant */
+  margin-bottom: 30px;
+}
+
+/* PARAGRAPH — Clean & Airy */
+.story-text p {
+  font-size: 15px;
+  line-height: 2;           /* More breathing room */
+  color: #444;
+  font-weight: 300;         /* Thin body text */
+  margin-bottom: 18px;
+}
+
+/* PARAGRAPH */
+.story-text p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 14px;
+}
+
+
+}

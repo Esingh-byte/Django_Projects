@@ -1,0 +1,160 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Home{% endblock title %}
+
+{% block body %}
+
+<!-- Hero Section -->
+<div class="hero-section">
+
+    <div class="hero-content">
+        <h1>Flower.</h1>
+    </div>
+
+</div>
+
+<!-- Product Section -->
+<div class="container my-5">
+
+  <div class="section-title text-center mb-5">
+    <h2>Our Best Bouquets</h2>
+    <span></span>
+</div>
+
+
+  <div class="row g-4">
+
+    <!-- Product 1 -->
+    <div class="col-md-4 col-sm-6">
+      <div class="product-card">
+
+        <img src="{% static '1.jpg' %}" alt="Bouquet">
+
+        <h5>Pink Elegance</h5>
+        <p class="price">₹ 1800</p>
+
+        <button class="btn btn-primary w-100">
+          Add to Cart
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="col-md-4 col-sm-6">
+      <div class="product-card">
+
+        <img src="{% static '3.jpg' %}" alt="Bouquet">
+
+        <h5>Pink Romance</h5>
+        <p class="price">₹ 2300</p>
+
+        <button class="btn btn-primary w-100">
+          Add to Cart
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="col-md-4 col-sm-6">
+      <div class="product-card">
+
+        <img src="{% static '2.jpg' %}" alt="Bouquet">
+
+        <h5>White Beauty</h5>
+        <p class="price">₹ 1999</p>
+
+        <button class="btn btn-primary w-100">
+          Add to Cart
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="col-md-4 col-sm-6">
+      <div class="product-card">
+
+        <img src="{% static '5.jpg' %}" alt="Bouquet">
+
+        <h5>Rainbow Love</h5>
+        <p class="price">₹ 2999</p>
+
+        <button class="btn btn-primary w-100">
+          Add to Cart
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="col-md-4 col-sm-6">
+      <div class="product-card">
+
+        <img src="{% static '7.jpg' %}" alt="Bouquet">
+
+        <h5>Rose Elegance</h5>
+        <p class="price">₹ 2099</p>
+
+        <button class="btn btn-primary w-100">
+          Add to Cart
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="col-md-4 col-sm-6">
+      <div class="product-card">
+
+        <img src="{% static '4.jpg' %}" alt="Bouquet">
+
+        <h5>Rose Harmony</h5>
+        <p class="price">₹ 1980</p>
+
+        <button class="btn btn-primary w-100">
+          Add to Cart
+        </button>
+
+      </div>
+    </div>
+ 
+<!-- STORY SECTION -->
+<div class="container story-section my-5">
+
+  <div class="row align-items-center">
+
+    <!-- IMAGE -->
+    <div class="col-md-4 mx-auto">
+      <img src="{% static 'h1.jpg' %}" 
+           alt="Flower Arrangement"
+           class="img-fluid story-image">
+    </div>
+
+    <!-- TEXT -->
+    <div class="col-md-6">
+      <div class="story-text">
+        <h5>THE FLOWER SHOP TALE</h5>
+
+        <p>
+          Each milestone, each relationship, every kind of bond calls for a unique
+          celebration. A celebration of moments and emotions that are just blooming,
+          even celebrating those that have already blossomed.
+        </p>
+
+        <p>
+          For such moments, there are luxury flower arrangements by The Flower Shop.
+          Aesthetically appealing to the eye, these arrangements mark the strength of
+          a bond and evoke emotions that only flowers can express.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+{% endblock body %}
